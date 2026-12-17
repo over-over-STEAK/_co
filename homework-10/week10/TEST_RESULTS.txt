@@ -1,0 +1,17 @@
+test_a_boundaries (test_assembler.AssemblerTests.test_a_boundaries) ... ok
+test_add (test_assembler.AssemblerTests.test_add) ... ok
+test_all_computations (test_assembler.AssemblerTests.test_all_computations) ... ok
+test_all_predefined (test_assembler.AssemblerTests.test_all_predefined) ... ok
+test_c_fields (test_assembler.AssemblerTests.test_c_fields) ... ok
+test_dest_and_jump (test_assembler.AssemblerTests.test_dest_and_jump) ... ok
+test_forward_backward_labels (test_assembler.AssemblerTests.test_forward_backward_labels) ... ok
+test_invalid_commands (test_assembler.AssemblerTests.test_invalid_commands) ... ok
+test_loop_binary (test_assembler.AssemblerTests.test_loop_binary) ... ok
+test_symbol_table_resets (test_assembler.AssemblerTests.test_symbol_table_resets) ... ok
+test_variables (test_assembler.AssemblerTests.test_variables) ... ok
+test_whitespace_comments (test_assembler.AssemblerTests.test_whitespace_comments) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
