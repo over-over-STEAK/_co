@@ -1,0 +1,2 @@
+PASS Square: 3 Jack file(s), 1234 executed VM instructions
+right/resize/quit; rectangles=19, freed=2; first=(-1, 0, 0, 30, 30); last=(-1, 43, 0, 44, 30)

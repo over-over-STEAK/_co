@@ -1,0 +1,2 @@
+PASS Pong: 4 Jack file(s), 1522 executed VM instructions
+Score: 0Game Over; rectangles=23, freed=3, directions=2

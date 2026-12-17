@@ -1,0 +1,25 @@
+test_array_nested (test_compiler.CompilerTests.test_array_nested) ... ok
+test_boolean (test_compiler.CompilerTests.test_boolean) ... ok
+test_constructor_and_method (test_compiler.CompilerTests.test_constructor_and_method) ... ok
+test_duplicate_variable (test_compiler.CompilerTests.test_duplicate_variable) ... ok
+test_forward_call (test_compiler.CompilerTests.test_forward_call) ... ok
+test_if_else (test_compiler.CompilerTests.test_if_else) ... ok
+test_implicit_method (test_compiler.CompilerTests.test_implicit_method) ... ok
+test_integer_expression (test_compiler.CompilerTests.test_integer_expression) ... ok
+test_invalid_integer (test_compiler.CompilerTests.test_invalid_integer) ... ok
+test_left_to_right (test_compiler.CompilerTests.test_left_to_right) ... ok
+test_lexer_comments_and_strings (test_compiler.CompilerTests.test_lexer_comments_and_strings) ... ok
+test_recursion (test_compiler.CompilerTests.test_recursion) ... ok
+test_scope_shadowing (test_compiler.CompilerTests.test_scope_shadowing) ... ok
+test_static (test_compiler.CompilerTests.test_static) ... ok
+test_strings (test_compiler.CompilerTests.test_strings) ... ok
+test_trailing_input (test_compiler.CompilerTests.test_trailing_input) ... ok
+test_undefined_variable (test_compiler.CompilerTests.test_undefined_variable) ... ok
+test_unterminated_comment (test_compiler.CompilerTests.test_unterminated_comment) ... ok
+test_unterminated_string (test_compiler.CompilerTests.test_unterminated_string) ... ok
+test_while (test_compiler.CompilerTests.test_while) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.006s
+
+OK

@@ -1,0 +1,27 @@
+Project 11: compile original Jack sources, execute VM using headless interpreter + limited OS shim.
+
+Not the official GUI VMEmulator; screen calls are recorded, not rendered.
+
+PASS Seven: 1 Jack file(s), 9 executed VM instructions
+Output=7
+
+PASS ConvertToBin: 1 Jack file(s), 6612 executed VM instructions
+RAM[8001..8016] (LSB first): 0: 0000000000000000; 7: 1110000000000000; 12345: 1001110000001100; 32767: 1111111111111110; -1: 1111111111111111; -32768: 0000000000000001
+
+PASS Square: 3 Jack file(s), 1234 executed VM instructions
+right/resize/quit; rectangles=19, freed=2; first=(-1, 0, 0, 30, 30); last=(-1, 43, 0, 44, 30)
+
+PASS Average: 1 Jack file(s), 337 executed VM instructions
+How many numbers? Enter a number: Enter a number: Enter a number: Enter a number: The average is 25
+
+PASS Pong: 4 Jack file(s), 1522 executed VM instructions
+Score: 0Game Over; rectangles=23, freed=3, directions=2
+
+PASS ComplexArrays: 1 Jack file(s), 884 executed VM instructions
+Test 1: expected result: 5; actual result: 5
+Test 2: expected result: 40; actual result: 40
+Test 3: expected result: 0; actual result: 0
+Test 4: expected result: 77; actual result: 77
+Test 5: expected result: 110; actual result: 110
+
+Result: 6/6 project groups; 11 Jack files in successful groups

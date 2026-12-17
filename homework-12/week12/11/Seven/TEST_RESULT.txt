@@ -1,0 +1,2 @@
+PASS Seven: 1 Jack file(s), 9 executed VM instructions
+Output=7

@@ -1,0 +1,2 @@
+PASS Average: 1 Jack file(s), 337 executed VM instructions
+How many numbers? Enter a number: Enter a number: Enter a number: Enter a number: The average is 25
