@@ -498,7 +498,6 @@ tools\VMEmulator.bat projects\12\MathTest\MathTest.tst
 
 Jack OS 的規模雖小，仍能呈現記憶體管理、硬體抽象、輸入輸出、模組化與系統初始化等重要概念。
 
-## 十、AI 使用說明
 
 ## 十、參考資料
 
